@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "permutaion": "cpp",
+        "iostream": "cpp",
+        "ostream": "cpp"
+    }
+}
